@@ -1,5 +1,5 @@
-Footer Logo
-J-1 Sector 63, Noida, Uttar Pradesh, 201301
+![Cosmic Trio](https://cosmictrio.com/cdn/shop/files/COSMIC-TRIO-LOGO-NEW-Small_4d289878-7c6b-4912-9b20-c70279c1fbbe.jpg?v=1726224901&width=320)
+
 
 [customercare@cosmictrio.com](mailto:customercare@cosmictrio.com)
 
